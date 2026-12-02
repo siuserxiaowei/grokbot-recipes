@@ -12583,7 +12583,7 @@
   },
   {
     "url": "https://github.com/onehumanbeing/grok-spaces",
-    "kept": false,
+    "kept": true,
     "cat": "A",
     "title": "grok-spaces：给 Bot 一个 macOS 常驻 HTML 工作区",
     "review": "Bot 写页面和逻辑，本仓提供宿主、存状态和动作桥；不改官方 App，仅 macOS，MIT",
@@ -12594,11 +12594,10 @@
       "unofficial"
     ],
     "level": "仓库已核对",
-    "verified": "2026-11-09",
+    "verified": "2026-12-02",
     "repo": "onehumanbeing/grok-spaces",
     "license": "MIT",
-    "last_push": "2026-11-07",
-    "drop_reason": "upstream GitHub repo returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
+    "last_push": "2026-12-01"
   },
   {
     "url": "https://github.com/QinGeneral/ai-quota-bar",
