@@ -290,7 +290,7 @@
   },
   {
     "url": "https://github.com/Bodila51/grok-bot-jev",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grok-bot-jev",
     "review": "在耗额度的大任务前加一层便宜的判断，思路省钱；依赖第三方服务",
@@ -302,7 +302,8 @@
     "verified": "2026-10-21",
     "repo": "Bodila51/grok-bot-jev",
     "last_push": "2026-09-28",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-02 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/markfulton/agent-cookie-sync",
@@ -861,7 +862,7 @@
   },
   {
     "url": "https://github.com/BotHarness/DeepSeekBot",
-    "kept": true,
+    "kept": false,
     "cat": "G",
     "title": "DeepSeekBot",
     "review": "基于 DeepSeek 的开源替代，多 Bot、长期记忆，中英文说明",
@@ -873,7 +874,8 @@
     "verified": "2026-10-21",
     "repo": "BotHarness/DeepSeekBot",
     "last_push": "2026-10-20",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-02 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/egoist/lorca",
@@ -6024,7 +6026,7 @@
   },
   {
     "url": "https://ai-study.wiki/zh/tutorials/grok-bot/grok-bot-getting-started/",
-    "kept": true,
+    "kept": false,
     "cat": "T1",
     "title": "入门：账号资格、安装与第一个任务（AI Atlas）",
     "review": "中文，先分清 Bot 和普通 Grok 聊天，再用一个只读小任务验收第一次交付，节奏稳",
@@ -6036,7 +6038,8 @@
     "verified": "2026-10-25",
     "author": "AI Atlas",
     "date": "2026-10-21",
-    "source": "sweep-1025am"
+    "source": "sweep-1025am",
+    "drop_reason": "upstream page returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://digital-sales-job.com/grok-bot-templates",
@@ -6579,7 +6582,7 @@
   },
   {
     "url": "https://github.com/ELU-Labs/dark-factory",
-    "kept": true,
+    "kept": false,
     "cat": "D",
     "title": "dark-factory",
     "review": "一段提示词让多个 Grok Bot 按工厂流水线改仓库，配合 ELU 做真实用户验证；需要分支保护和预览部署",
@@ -6594,7 +6597,8 @@
     "source": "sweep-1026pm",
     "repo": "ELU-Labs/dark-factory",
     "last_push": "2026-10-26",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/exa-pub/grokbot-tunnel",
@@ -10530,7 +10534,7 @@
   },
   {
     "url": "https://github.com/Vedthakar/agent-hub",
-    "kept": true,
+    "kept": false,
     "cat": "D",
     "title": "Vedthakar/agent-hub：跨 Agent 情境总线",
     "review": "在 Claude、ChatGPT、Gemini、Grok Bot 等之间静默同步情境与批准交接；MIT。与 SiegoZhang/agent-hub 不是同一项目，勿混链",
@@ -10542,7 +10546,8 @@
     "level": "只核实仓库",
     "verified": "2026-11-03",
     "repo": "Vedthakar/agent-hub",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/ekastle/stl-price-manager-skill",
@@ -12562,7 +12567,7 @@
   },
   {
     "url": "https://github.com/nisaral/grokbot-conductor",
-    "kept": true,
+    "kept": false,
     "cat": "A",
     "title": "grokbot-conductor：Windows 本机文件夹/时钟唤醒已有 Bot",
     "review": "本机丢文件或到点就打开对应 Bot、简报放剪贴板；你在官方 App 里点发送前不耗额度，MIT",
@@ -12576,7 +12581,8 @@
     "verified": "2026-11-09",
     "repo": "nisaral/grokbot-conductor",
     "license": "MIT",
-    "last_push": "2026-11-07"
+    "last_push": "2026-11-07",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-02 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/onehumanbeing/grok-spaces",
@@ -12591,10 +12597,10 @@
       "unofficial"
     ],
     "level": "仓库已核对",
-    "verified": "2026-11-09",
+    "verified": "2026-12-02",
     "repo": "onehumanbeing/grok-spaces",
     "license": "MIT",
-    "last_push": "2026-11-07"
+    "last_push": "2026-12-01"
   },
   {
     "url": "https://github.com/QinGeneral/ai-quota-bar",
@@ -13444,7 +13450,7 @@
   },
   {
     "url": "https://github.com/Macro-Harder/grokbot-rag",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grokbot-rag：本地检索 AgenC 桥协议文档的 MCP",
     "review": "关键词加向量混合检索，返回带出处的结果并标成数据而非指令；建议在云电脑里用命令拉起，不要暴露公网地址；1 星的早期项目，Apache-2.0",
@@ -13457,7 +13463,8 @@
     "verified": "2026-11-10",
     "repo": "Macro-Harder/grokbot-rag",
     "license": "Apache-2.0",
-    "last_push": "2026-11-10"
+    "last_push": "2026-11-10",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/zyamzin/cursor-usage-bar",
@@ -15016,7 +15023,7 @@
   },
   {
     "url": "https://github.com/sai-softwareforest/grove",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grove：给代码库画地图的 Grok Bot MCP",
     "review": "把文档、实际代码和测试对照着整理成地图，让 Bot 读大仓库时少走弯路（MIT）",
@@ -15026,7 +15033,8 @@
     ],
     "level": "仓库已核对",
     "verified": "2026-11-13",
-    "source": "upstream"
+    "source": "upstream",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/willmather95/seo-pack",
@@ -15183,7 +15191,7 @@
   },
   {
     "url": "https://github.com/mebcode/ai-job-hunter",
-    "kept": true,
+    "kept": false,
     "cat": "F",
     "title": "ai-job-hunter：Notion 求职流水线",
     "review": "先建候选人档案，再定时筛岗、打分和改简历，填表停在提交前等你确认（MIT）",
@@ -15198,7 +15206,8 @@
     "license": "MIT",
     "last_push": "2026-11-13",
     "author": "mebcode",
-    "source": "github"
+    "source": "github",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-11-18 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/milo-the-machine/hermes-grokbot-bridge",
@@ -15487,7 +15496,7 @@
   },
   {
     "url": "https://github.com/tyler-jewell/grok-bot-plugins",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "SkiHerd：滑雪小队地图插件",
     "review": "通过 Grok Bot 连接 MCP 管滑雪小队、位置和路线，组数据按说明在创建后 24 小时删除，位置共享前需确认成员（MIT）",
@@ -15502,7 +15511,8 @@
     "license": "MIT",
     "last_push": "2026-11-13",
     "author": "tyler-jewell",
-    "source": "github"
+    "source": "github",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-02 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/Spidermanrobin/awesome-grokbots",
@@ -17130,7 +17140,7 @@
   },
   {
     "url": "https://github.com/CoworkLab/open-grok-bot",
-    "kept": true,
+    "kept": false,
     "cat": "G",
     "title": "CoworkLab/open-grok-bot：自备密钥的安卓多 Bot 客户端（非官方）",
     "review": "独立开源安卓应用，用 GeckoView 浏览器，密钥自己配，带审批、保险库和并行 Bot；与官方 Grok Bot 不是同一个产品，仓库暂无说明文档（MIT）",
@@ -17146,7 +17156,8 @@
     "license": "MIT",
     "last_push": "2026-11-18",
     "author": "CoworkLab",
-    "source": "github"
+    "source": "github",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-02 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/BotShelfVampire/botshelf-mcp",
