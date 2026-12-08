@@ -11,8 +11,8 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **421** 个生态项目和学习资源，每条都打开核对过
-- **614** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
+- **420** 个生态项目和学习资源，每条都打开核对过
+- **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
 
@@ -115,7 +115,7 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（421）
+## 生态清单（420）
 
 ### 官方与工具（56）
 
@@ -353,7 +353,7 @@
 - [BotShelf 非官方工具包：技能、例程简报和 Bot 设置清单](https://github.com/BotShelfVampire/botshelf-grok-bot-tools) - 71 段可复制文本（技能、例程、设置清单和检查表），按官方文档写成且停在发送、付款、删除之前；作者写明尚未在真实账号上跑过（MIT）。标签：`skills` `routines` `untested` 📦
 - [botshelf-mcp：只读 MCP，检索免费团队配方和 Grok Bot 工具](https://github.com/BotShelfVampire/botshelf-mcp) - 连上即可搜索、阅读 BotShelf 上的公开条目，不写不存、也不要账号；收费条目只给链接。多数条目作者标明未实测（MIT）。标签：`mcp` `directory` `readonly` 📦
 
-### 多 Bot 团队（63）
+### 多 Bot 团队（62）
 
 - [botteams](https://github.com/ellelion/botteams) - 一个文件装下一整支团队（Bot、群聊、Routine），看一次性编排怎么写。标签：`teams` `install` 📦
 - [grok-bot-profiles](https://github.com/HAEGONG/grok-bot-profiles) - 需求、复现、提交、审查四个角色分开，审查的 Bot 单独对话，分工很清楚。标签：`teams` `dev` 📦
@@ -393,7 +393,6 @@
 - [mission-control-kit：自托管 Bot 团队看板](https://github.com/medicfsd/mission-control-kit) - 各 Bot 写共享 JSONL，脚本生成今日简报/待批/进行中；密码+passkey。MIT，自托管凭证自担。标签：`dashboard` `multi-bot` `self-hosted` 📦
 - [grok-bot-ops-team：带 ops 层的多 Bot 模板](https://github.com/antonvnukov/grok-bot-ops-team) - 六类停机问人、Deming 审稿、日志门禁、kill 规则与周度退役；AGENTS.md + Use this template。MIT。标签：`multi-bot` `ops` `template` `safety` 📦
 - [portfolio-research-desk：六席美股研究台](https://github.com/miniLV/portfolio-research-desk) - 工作日早报串财报/文件/估值/期权/论点，永不下单；可拆专岗，持仓只贴聊天。标签：`multi-bot` `finance` `research` `chinese` 📦
-- [grok-bot-team-management：团队运转与账号交接 Skill](https://github.com/luxiaolei/grok-bot-team-management) - 精干花名册、契约落 git、一人交付一人验收；含全量/增量交接与少唤醒原则。标签：`multi-bot` `skills` `handoff` `ops` 📦
 - [grok-bot-3d-campus：多 Bot 团队的 3D 作战室](https://github.com/sarbarshem/grok-bot-3d-campus) - 主 Bot 按 SKILL 在你自己的 Vercel 上搭，看各团队在忙啥、待批事项和用量；演示站全是虚构数据，对外动作仍回聊天确认，MIT。标签：`multi-bot` `dashboard` `3d` `mit` 📦
 - [Grok Ship：把 Bot 变成小软件工厂（已被官方模板取代）](https://github.com/kunchenguid/grok-ship) - scout 只出报告、ship 才开 PR，PR 前有对抗式评审，本地 sqlite 记待办；作者已标注被官方 Firstmate 模板取代，新用户直接看模板，MIT。标签：`software-factory` `cloud-agents` `superseded` `mit` 📦
 - [conductor：主 Bot 按职责把活路由给专岗](https://github.com/thiago-desa/conductor) - 一份人设加路由和上手两个 Skill，带虚构日例与评测；交接不带密钥、只在等你拍板时打扰，适合已有三五个专岗的团队，MIT。标签：`router` `main-bot` `multi-bot` `mit` 📦

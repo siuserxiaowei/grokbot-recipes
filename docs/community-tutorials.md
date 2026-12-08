@@ -2,7 +2,7 @@
 
 X、博客和其他网站上的 Grok Bot 教程，按主题整理。标题和短评都是我们自己写的，版权归原作者。
 
-共 614 篇，每篇都打开核对过：还能访问、作者和日期对得上、内容确实讲 Grok Bot。文中的数字是作者自己说的。
+共 611 篇，每篇都打开核对过：还能访问、作者和日期对得上、内容确实讲 Grok Bot。文中的数字是作者自己说的。
 
 ## 入门与配置（136）
 
@@ -143,7 +143,7 @@ X、博客和其他网站上的 Grok Bot 教程，按主题整理。标题和短
 - [教程 02/14：把一件长期工作交给同一个 Bot 记住做法](https://x.com/InvisibleBui/status/2122544008102646266) - 把工作范围、来源和确认边界一起交给同一个 Bot 记住，再给一件能验收的小任务；会变动的事实仍要重新打开来源核对 · @InvisibleBui · 2026-11-17。标签：`setup` `memory` `chinese`
 - [教程 04/14：把事实、推断和未核实项分开](https://x.com/InvisibleBui/status/2122620488992031206) - 对照公开来源时分成事实、推断和未说明三项，每条事实附原文链接；未说明不能写成「不支持」，推断也不是事实 · @InvisibleBui · 2026-11-17。标签：`sources` `prompts` `chinese`
 
-## 多 Bot 团队（116）
+## 多 Bot 团队（115）
 
 - [十分钟建一支团队](https://x.com/zodchiii/status/2090778823050592662) - 英文，先建首席助理，再让它去建其他岗位 · @zodchiii · 2026-08-21。标签：`team` `chief-of-staff`
 - [首席加岗位的最小团队](https://x.com/Av1dlive/status/2090366905169379554) - 英文早期热帖，语气偏宣传，当最小团队的参考 · @Av1dlive · 2026-08-20。标签：`team` `starter`
@@ -257,12 +257,11 @@ X、博客和其他网站上的 Grok Bot 教程，按主题整理。标题和短
 - [中文拆解 1.0 演示：团队共享、进会议、主动巡检](https://x.com/arito_si/status/2122467166163460278) - 对照官方 1.0 视频，逐步写了改 Team Bot、会中提问查资料、早上巡检、审核团队教的新规矩，以及邮件日历和 GitHub 的用法；文中的省时说法是作者自己的 · @arito_si · 2026-11-16。标签：`1.0` `team-bots` `meetings` `chinese`
 - [用 Grok Bot 编排、本机 Codex 执行：幕僚长派 GitHub 工单](https://x.com/zhu185178/status/2120171874676347035) - 只用幕僚长对话，任务记在 GitHub Ticket，Codex 在本机 Mac 后台做、Webhook 回调验收；文中有从零搭团队的步骤，对外发布走审批卡 · @zhu185178 · 2026-11-10。标签：`multi-agent` `codex` `github` `chinese`
 - [1.0 有什么新变化、哪些套餐能用（METAGROK）](https://metagrok.io/how-to/whats-new-in-grok-bot-1-0) - 按官方说明整理团队 Bot、会议和主动提议分别对应哪些套餐，并写了团队记忆和技能改动要等负责人审核 · @METAGROK · 2026-11-17。标签：`1.0` `team-bots` `meetings` `english`
-- [1.0：团队 Bot、会议和套餐限制（Sumus）](https://sumus.im/blog/grok-bot-1-0) - 对照官方说明梳理 1.0 的分享、会议和审批变化，也写了套餐限制和共享登录风险；文末同时介绍作者自己的替代产品 Sumus · @Sumus · 2026-11-12。标签：`1.0` `team-bots` `meetings` `english`
 - [怎么分享团队 Bot：会议、日报、客户、社区五种岗位](https://ainewstodaypodcast.com/episodes/grok-team-bot) - 根据 Julian Goldie 节目整理发布和分享团队 Bot 的步骤，举例会议、日报、客户、审计、社区五种岗位，并列出忘记发布、不管 Review learnings 等失误 · @Julian Goldie · 2026-11-14。标签：`1.0` `team-bots` `multi-bot` `english`
 - [官方会计团队：五个 Bot 各管订单到收款的一段](https://x.ai/news/grok-bot-accounting) - SpaceXSI 把开通、开票、账单支持、到账核销和催收交给五个团队 Bot，先把流程做成可审计的内部应用，手册放 Notion 且 Bot 不能改；低风险自动做，退款等要指定的人批，培养大约三周 · @SpaceXSI · 2026-11-17。标签：`official` `team-bots` `accounting` `english`
 - [Grok Bot Inc：按 10 步招人，搭一套自己的 Agent 班子](https://x.com/0xMorlex/status/2122703423854281141) - 1.0 之后的英文长文，从幕僚长、趋势雷达、X 分析员开始一个个招，强调章程、共享工具和审批线；X 连接器只读，密码不进聊天。和作者早前那篇 Opus 5.5 十步导读不是同一篇 · @0xMorlex · 2026-11-17。标签：`multi-bot` `harness` `team-bots` `english`
 
-## Routine 与额度（78）
+## Routine 与额度（77）
 
 - [Grok Bot 省额度教程](https://x.com/czzzzzzJ_/status/2109600412366160101) - 中文，手把手讲怎么省额度 · @czzzzzzJ_ · 2026-10-12。标签：`cost` `chinese`
 - [每周对照新功能检查用法](https://x.com/Michael_Fenech_/status/2108145378323542306) - 英文，让 Bot 每周看更新日志，提醒你哪些功能该用上 · @Michael_Fenech_ · 2026-10-08。标签：`routine` `updates`
@@ -288,7 +287,6 @@ X、博客和其他网站上的 Grok Bot 教程，按主题整理。标题和短
 - [Free Games Scout：只认官方商店的免费游戏侦察（X 帖子）](https://x.com/elvenmaidinn/status/2114317639527080391) - 英文，定时查免费游戏、每条回官方商店核实；我们用 Epic 和 GOG 官方接口自己实跑了一版，写成了中文教程 · @elvenmaidinn · 2026-10-25。标签：`routine` `games` `english`
 - [Don't Leave Me Hanging：盯住邮件里没收尾的事（X 帖子）](https://x.com/BrianRoemmele/status/2114394724849385687) - 英文，让 Bot 定期翻邮件，找出还没回、还没跟进的往来提醒你收尾；读邮件的权限要先想清楚 · @BrianRoemmele · 2026-10-25。标签：`email` `routine` `english`
 - [上下文反复重读最耗额度（X 帖子）](https://x.com/GrokBotRadar/status/2114409935345971231) - 英文，解释长对话里缓存反复重读为什么让额度掉得快，并提醒看自动续额设置；和我们已有的额度说明重合，作补充看 · @GrokBotRadar · 2026-10-26。标签：`quota` `cache` `english`
-- [learncursor.dev：Grok Bot 的技能和 Routine 讲解（英文）](https://learncursor.dev/learn/cursor-agents/grok-bot-skills-routines) - 英文教程页，把技能和 Routine 分开讲，再说两者怎么配合；概念清楚，适合想弄懂两者区别的人。标签：`skill` `routine` `english`
 - [六条 Routine 把早晨从开工改成验收（X 长文）](https://x.com/eng_khairallah1/status/2114647320834810139) - 英文长文：构建轮班、发布雷达、来源包、客户台账、收件分拣、周五复盘六条，强调一事一 Bot、无事不打扰、只起草不代发 · @eng_khairallah1 · 2026-10-26。标签：`routine` `prompt` `english`
 - [Routine 记账员：算唤醒次数、加变化检查（X 帖）](https://x.com/gippp69/status/2114689520964677797) - 英文串帖：可粘贴审计提示词，估唤醒次数、建议先比变化再跑、付款类保持草稿，最后出前后对比表并存成 Skill · @gippp69 · 2026-10-26。标签：`routine` `quota` `prompt` `english`
 - [每周功能对照：首席 Bot 对照更新日志改 Routine（X 长文）](https://x.com/Michael_Fenech_/status/2114661816873734316) - 英文七步：只读官方更新，把新功能映射到现有 Routine，只出提案不擅自改；适合怕绕路和额度浪费的人 · @Michael_Fenech_ · 2026-10-26。标签：`routines` `changelog` `weekly` `english`
@@ -343,7 +341,7 @@ X、博客和其他网站上的 Grok Bot 教程，按主题整理。标题和短
 - [Grok Bot 系列 2-7｜多平台盯盘与异常提醒（X 长文）](https://x.com/ai_goge/status/2120003316730265904) - 按自己账号近 30 天数据定爆款、负面、掉粉门槛，例程没事不出声；隐藏、屏蔽和发帖仍由你动手，国内平台多靠导出或登录后台 · @ai_goge · 2026-11-10。标签：`routine` `alerts` `analytics` `chinese`
 - [一套 Bot 怎么省额度：先查用量页，再按三层砍空转](https://x.com/cgnot996/status/2122860541907743010) - 铁柱AGI 的 11 月新长文，讲额度常白花在硬点浏览器、Bot 之间传话、群聊和过密定时检查；先在用量页按 Bot 和来源找大头，再改成走接口或脚本、一件事交给一个 Bot 做完、定时间隔拉长、没变化不汇报 · @cgnot996 · 2026-11-18。标签：`cost` `usage` `multi-bot` `chinese`
 
-## 连接、技能与记忆（98）
+## 连接、技能与记忆（97）
 
 - [Grok Bot 和本地助手打通](https://x.com/fankaishuoai/status/2111361067041673452) - 中文，用 Webhook 和 GitHub 把云端和本机连起来 · @fankaishuoai · 2026-10-17。标签：`webhook` `local`
 - [用 Tailscale 连 Bot 的云电脑](https://x.com/SpringHaoAI/status/2095915259521585458) - 中文保姆级教程，从本机 SSH 进 Bot 的电脑 · @SpringHaoAI · 2026-09-04。标签：`ssh` `tailscale`
@@ -431,7 +429,6 @@ X、博客和其他网站上的 Grok Bot 教程，按主题整理。标题和短
 - [在 X 上标记 @bot 并接入 X Chat（Study GrokBot 11-11 期）](https://studygrokbot.com/zh/issues/2026-11-11/) - 对照官方文档讲准备条件、@bot 三种回复、不吭声时怎么查，以及 X Chat 连错账号时怎么重新关联；帖子是公开的，别把私密信息写进去 · @Study GrokBot · 2026-11-11。标签：`x` `at-bot` `x-chat` `chinese`
 - [给 Bot 领专属邮箱并用来触发 Routine（Study GrokBot 11-10 期）](https://studygrokbot.com/zh/issues/2026-11-10/) - 讲 mail.grokbot.com 怎么领、能收账单和周报、发信为何要你点头，以及陌生来信的安全边界 · @Study GrokBot · 2026-11-10。标签：`email` `routine` `chinese`
 - [Grok Bot 官方连接器支持 Tailscale（X）](https://x.com/lxz2677/status/2120388705617953205) - 中文快讯，在连接器里搜 Tailscale 授权就能让 Bot 访问你 tailnet 里的设备，作者观察是单向的；本来要上公网的私有服务现在可以只留内网 · @lxz2677 · 2026-11-11。标签：`tailscale` `connector` `chinese`
-- [Grok Bot 和 GitHub：有没有官方仓库、连接器能做什么（Sumus）](https://sumus.im/blog/grok-bot-github) - 英文问答，讲清 Grok Bot 本身不开源、官方 GitHub 连接器能读仓库/提交/PR 评论，社区仓库都不是官方出品；适合先搞清边界再装第三方包 · @Sumus · 2026-10-27。标签：`github` `connector` `english`
 - [Grok Bot 三个月：10 个值得装的 GitHub 仓库（X）](https://x.com/de1lymoon/status/2120624000971800949) - 按用途挑了技能库、派活桥、团队安装器、看板这几类，大部分我们已收；当作入门导航不错，装之前逐个看许可证和权限 · @de1lymoon · 2026-11-12。标签：`github` `skills` `roundup` `english`
 - [在 Grok Bot 云电脑里跑 Claude Code 三个月（X）](https://x.com/Stanllll6o/status/2120383483076071546) - 中文实操回顾，作者把 Claude Code 装在 Bot 的云电脑里长期用，补充了静态 IP 让手机也能接着用；部署网络相关设置前先想清楚暴露面 · @Stanllll6o · 2026-11-11。标签：`claude-code` `cloud-computer` `chinese`
 - [Tailscale 加 Pinky：让 Bot 经电脑操控手机（X）](https://x.com/0xmomonifty/status/2120405103782117876) - 电脑上装 Tailscale 和 Pinky 连好手机，再在 Bot 的远程智能体里接上，就能远程动手机；手机权限很大，先想清楚边界 · @0xmomonifty · 2026-11-11。标签：`tailscale` `phone`

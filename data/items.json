@@ -6505,7 +6505,7 @@
   },
   {
     "url": "https://learncursor.dev/learn/cursor-agents/grok-bot-skills-routines",
-    "kept": true,
+    "kept": false,
     "cat": "T3",
     "title": "learncursor.dev：Grok Bot 的技能和 Routine 讲解（英文）",
     "review": "英文教程页，把技能和 Routine 分开讲，再说两者怎么配合；概念清楚，适合想弄懂两者区别的人",
@@ -6516,7 +6516,8 @@
     ],
     "level": "读过文档",
     "verified": "2026-10-26",
-    "source": "sweep-1026am"
+    "source": "sweep-1026am",
+    "drop_reason": "upstream page returns 404 as of 2026-12-08 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://grokbotguide.ai/zh/",
@@ -12153,7 +12154,7 @@
   },
   {
     "url": "https://github.com/luxiaolei/grok-bot-team-management",
-    "kept": true,
+    "kept": false,
     "cat": "D",
     "title": "grok-bot-team-management：团队运转与账号交接 Skill",
     "review": "精干花名册、契约落 git、一人交付一人验收；含全量/增量交接与少唤醒原则",
@@ -12167,7 +12168,8 @@
     "verified": "2026-11-06",
     "repo": "luxiaolei/grok-bot-team-management",
     "license": "MIT",
-    "last_push": "2026-11-06"
+    "last_push": "2026-11-06",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-08 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/Anudorannador/Agent2GrokBot",
@@ -14278,7 +14280,7 @@
   },
   {
     "url": "https://sumus.im/blog/grok-bot-github",
-    "kept": true,
+    "kept": false,
     "cat": "T4",
     "title": "Grok Bot 和 GitHub：有没有官方仓库、连接器能做什么（Sumus）",
     "review": "英文问答，讲清 Grok Bot 本身不开源、官方 GitHub 连接器能读仓库/提交/PR 评论，社区仓库都不是官方出品；适合先搞清边界再装第三方包",
@@ -14290,7 +14292,8 @@
     "level": "读过内容",
     "verified": "2026-11-12",
     "author": "Sumus",
-    "date": "2026-10-27"
+    "date": "2026-10-27",
+    "drop_reason": "upstream page redirects to sumus.ai and returns 404 as of 2026-12-08 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://x.com/de1lymoon/status/2120624000971800949",
@@ -17018,10 +17021,11 @@
     ],
     "author": "Sumus",
     "date": "2026-11-12",
-    "kept": true,
+    "kept": false,
     "level": "读过内容",
     "verified": "2026-11-18",
-    "source": "web"
+    "source": "web",
+    "drop_reason": "upstream page redirects to sumus.ai and returns 404 as of 2026-12-08 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://ainewstodaypodcast.com/episodes/grok-team-bot",
