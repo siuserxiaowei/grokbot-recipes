@@ -15175,7 +15175,7 @@
   },
   {
     "url": "https://github.com/johnatfreecoffee/omarchy-voice-wake",
-    "kept": true,
+    "kept": false,
     "cat": "A",
     "title": "omarchy-voice-wake：喊名字进入 Bot 语音",
     "review": "Omarchy 桌面离线识别唤醒词后打开指定 Bot，语音启动依赖界面识别，版本变化后需重新核对（Apache-2.0）",
@@ -15190,7 +15190,8 @@
     "license": "Apache-2.0",
     "last_push": "2026-11-14",
     "author": "johnatfreecoffee",
-    "source": "github"
+    "source": "github",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-11 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/mebcode/ai-job-hunter",

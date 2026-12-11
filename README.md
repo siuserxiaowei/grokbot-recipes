@@ -11,7 +11,7 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **420** 个生态项目和学习资源，每条都打开核对过
+- **419** 个生态项目和学习资源，每条都打开核对过
 - **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
@@ -115,9 +115,9 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（420）
+## 生态清单（419）
 
-### 官方与工具（56）
+### 官方与工具（55）
 
 - [xAI 开发者文档](https://docs.x.ai) - 模型、接口和工具调用的权威说明，别处说法有冲突时以这里为准。标签：`official` `docs` 📘
 - [xai-org（GitHub 组织）](https://github.com/xai-org) - xAI 自己维护的开源组织，SDK 和公开模型都从这里找。标签：`official` `sdk` 📘
@@ -169,7 +169,6 @@
 - [x-bot-unread-filter：x.com 未读数里去掉 Bot 会话](https://github.com/mreasonyang/x-bot-unread-filter) - 油猴脚本，让网页版 X 的私信红点只算真人消息，Bot 会话不再刷未读；小而实用，带测试。标签：`x` `userscript` `mit` 📦
 - [官方：Introducing Grok Bot 1.0](https://x.ai/news/grok-bot-1-0) - 正式版公告：多人共用的 Team Bot、能进 Slack/Teams 和视频会议、主动接活，浏览器和文档能力也加强了；英文。标签：`official` `1.0` `team-bots` `english` 📘
 - [官方 X：Mac 版可用信息、邮件、备忘录等 7 个系统应用](https://x.com/bot/status/2120946968403095906) - Mac 上能直接读写信息、邮件、备忘录、提醒事项、日历、位置和通讯录；先想清楚每个权限要不要开 · @bot · 2026-11-12。标签：`official` `mac` `system-apps` 📦
-- [omarchy-voice-wake：喊名字进入 Bot 语音](https://github.com/johnatfreecoffee/omarchy-voice-wake) - Omarchy 桌面离线识别唤醒词后打开指定 Bot，语音启动依赖界面识别，版本变化后需重新核对（Apache-2.0）。标签：`linux` `voice` `desktop` 📦
 - [grokbot-alarm：等待决策时响起手机闹钟](https://github.com/WanManDu/grokbot-alarm) - Bot 经 ntfy 把待确认问题送到 Android，答题后回传下一步；主题密钥即访问凭证，手机需保持后台监听（MIT）。标签：`android` `notification` `approval` 📦
 - [grok-bot-tray：Windows 关闭窗口缩到托盘](https://github.com/foztrk/grok-bot-tray) - 为官方桌面端增加可切换的托盘行为并附恢复脚本；会修改应用文件，升级后仍需重新核对（MIT）。标签：`windows` `desktop` `tray` 📦
 - [grok-bot-tui：终端里的非官方 Bot 界面](https://github.com/Kuanyeah/grok-bot-tui) - 在已收的 grok-bot-cli 传输层上做的终端聊天界面，支持图片附件、表情回应和彩色头像；截图都用离线假数据（MIT）。标签：`tui` `terminal` `client` 📦
