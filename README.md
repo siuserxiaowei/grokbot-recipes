@@ -744,6 +744,14 @@
 - [附录 C · 版本说明](https://grokguide.si/appendix/version)
 - [D · 实战教程：从零搭建你的 Bot 团队](https://grokguide.si/appendix/video-grok-bot-101)
 
+## 📱 X / Grok 账号手机号风控与 X Money 区号核验参考
+
+在配置 `tibot`、`x-radar`、`x-virality-score` 等 X 生态配方，或测试 X / Grok 与 X Money 账号风控时，如果遇到高频 SMS 复验或接码号触发锁号，可以结合以下公开排查文档与零登录本地工具自查：
+
+- [Grok / X 手机号验证与海外实体卡指南](https://getgiffgaff.com/guides/grok-phone-verification/) — 梳理一次性接码号与本人可控实体 SIM 的风控差异及常见 SMS 触发点。
+- [2026 X Money 美国 +1 vs 英国 +44 手机号实测边界](https://getgiffgaff.com/guides/x-money-phone-number-enc-giffgaff-guide/) — 对照美国 `+1` 与英国 `+44` 实体号在 X Money 灰度/区号校验中的适用边界。
+- [30 秒零登录海外实体 SIM 选卡工具](https://getgiffgaff.com/tools/sim-selector/) — 纯浏览器本地运行，按 AI / X 注册与长期保号需求快速比对合适方案。
+
 ## 参与贡献
 
 见 [CONTRIBUTING.md](CONTRIBUTING.md)。不收任何密钥、密码、cookie、经营数字和个人隐私信息。
