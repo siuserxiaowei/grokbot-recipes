@@ -41,4 +41,4 @@
 
 - 要看内容才能下结论的活（比如文章好不好）不适合全交给脚本，脚本只负责抓取和数数。
 - Routine 每次还是会叫醒 Bot，省下的是醒来之后的活；频率本身也要从低开始。
-- 思路参考 [grok-bot-local-first](https://github.com/MarkusIsaksson1982/grok-bot-local-first)。
+- 思路参考 `MarkusIsaksson1982/grok-bot-local-first`（原仓库已 404）。

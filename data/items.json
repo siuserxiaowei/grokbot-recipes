@@ -4841,7 +4841,7 @@
   },
   {
     "url": "https://github.com/MarkusIsaksson1982/grok-bot-local-first",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grok-bot-local-first",
     "review": "英文技能包，把巡检、比对这类固定步骤交给本机 Python 小脚本，脚本最后只吐一行 JSON，Bot 只在要判断时出手；另有启用和运维说明，付费版是可选项",
@@ -4854,7 +4854,8 @@
     "source": "sweep-1023pm",
     "repo": "MarkusIsaksson1982/grok-bot-local-first",
     "last_push": "2026-10-23",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-19 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://x.com/0xKingsKuan/status/2113541121892921683",
@@ -9293,7 +9294,7 @@
   },
   {
     "url": "https://github.com/number5meme/grokbot-larkbot-bridge",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grokbot-larkbot-bridge：Lark 长连接接 Routine",
     "review": "飞书国际版自建应用走官方长连接，纯出站把私聊和群 @ 转给 Routine webhook，可回文本图片文件；MIT，密钥和 owner 保护要先配好",
@@ -9306,7 +9307,8 @@
     "verified": "2026-10-30",
     "repo": "number5meme/grokbot-larkbot-bridge",
     "last_push": "2026-10-30",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-19 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/LofiSu/grok-export-tool",
@@ -11520,7 +11522,7 @@
   },
   {
     "url": "https://github.com/number5meme/grokbot-wechatclaw-bridge",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grokbot-wechatclaw-bridge：微信 ClawBot 桥到 webhook",
     "review": "Tencent iLink 出站长轮询，把微信消息 JSON POST 到任意 webhook；配套 reply.sh，可给 Grok Bot Routine 回消息；无公网端口，MIT",
@@ -11534,11 +11536,12 @@
     "verified": "2026-11-05",
     "repo": "number5meme/grokbot-wechatclaw-bridge",
     "last_push": "2026-10-30",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-19 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/number5meme/grokbot-qqbot-bridge",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "grokbot-qqbot-bridge：QQ Bot 桥到 webhook",
     "review": "QQ Open Platform v2 出站 WebSocket，私聊消息转发 webhook；可选 Cloudflare Worker 常开中继；和微信桥同作者，MIT",
@@ -11552,7 +11555,8 @@
     "verified": "2026-11-05",
     "repo": "number5meme/grokbot-qqbot-bridge",
     "last_push": "2026-10-30",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-19 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://grokguide.si/tutorials/activity-log",

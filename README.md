@@ -11,7 +11,7 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **420** 个生态项目和学习资源，每条都打开核对过
+- **416** 个生态项目和学习资源，每条都打开核对过
 - **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
@@ -115,7 +115,7 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（420）
+## 生态清单（416）
 
 ### 官方与工具（55）
 
@@ -206,7 +206,7 @@
 - [SMF Works：Michael Gannotti 的 Bot 模板集](https://github.com/smfworks/grok-bot-templates) - 按岗位提供可导入的 Bot 链接，含升学、事实核查、团队巡检与开发搭档，适合先挑单个职责试用（MIT）。标签：`templates` `roles` `directory` 📦
 - [Awesome Grok Bot：按岗位挑模板](https://github.com/LinXiaoTao/awesome-grokbot) - 中英文目录按销售、工程和日常岗位列出可导入的 Bot 链接，保留作者署名，适合先挑单个职责试用（MIT）。标签：`awesome` `templates` `directory` 📦
 
-### 技能与连接（143）
+### 技能与连接（139）
 
 - [grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - 把模板当工程来做：有规范、有打分、有团队和 Routine 目录，写自己的模板前对照一下。标签：`templates` `spec` 📦
 - [botskills](https://github.com/PramodDutta/botskills) - 每个设定都写明“哪件事必须先问你”，安全边界的写法很值得学。标签：`skills` `guardrails` 📦
@@ -229,7 +229,6 @@
 - [gb2gpt](https://github.com/EdmundLimBoEn/gb2gpt) - 在 ChatGPT 对话里给自己的 Bot 团队派活，自己架一个小服务当中转；要 ChatGPT 付费版的开发者模式和公网 HTTPS 地址，许可不允许商用。标签：`chatgpt` `mcp` 📦
 - [Send to Grok Bot](https://github.com/jamespendry/send-to-grok-bot) - 给 x.com 每条帖子加个发送按钮，一键交给你的 Bot，iPhone 走分享菜单；扩展还没上架商店要手动加载，手机路线经作者的中转服务。标签：`chrome-extension` `x` 📦
 - [ISR Bot（原 Watchtower）](https://github.com/ken-aisec/grokbot-isr-bot) - 给共用一台云电脑的 Bot 们配一个安全官：装模板前先审、打安全分、放诱饵文件、出周报；默认只读，改动要你点头；仓库已从 Watchtower 更名为 ISR Bot。标签：`security` `audit` 📦
-- [grok-bot-local-first](https://github.com/MarkusIsaksson1982/grok-bot-local-first) - 英文技能包，把巡检、比对这类固定步骤交给本机 Python 小脚本，脚本最后只吐一行 JSON，Bot 只在要判断时出手；另有启用和运维说明，付费版是可选项。标签：`skill` `quota` 📦
 - [grok-bot-mcp](https://github.com/cherwinyu/grok-bot-mcp) - Windows 上的 MCP 服务，让 Bot 把编程活交给本机代理，最后用 git diff 验收，改动看得见。标签：`mcp` `windows` `coding` 📦
 - [grokbot-skills](https://github.com/dallintwatts/grokbot-skills) - 一组技能附带 sha256 清单，装之前先对哈希，被改过就不装；我们照着写了一篇钉版本教程。标签：`skills` `sha256` `security` 📦
 - [broom](https://github.com/onlymehdi/broom) - 只靠技能说明清理 Gmail 垃圾信，只挪进回收站、不点退订，银行和订单邮件默认不碰，刚建的仓库，先拿小范围试。标签：`gmail` `skills` `inbox` 📦
@@ -251,7 +250,6 @@
 - [datadda27/grokbot-skills](https://github.com/datadda27/grokbot-skills) - 给公开模板（如 CFB Portal Tracker、Prepper）配的现成 skill；技能会跟着仓库更新，装之前钉住版本看一遍。标签：`skill` `templates` 📦
 - [Inbox Sentry：只读盯 Outlook 提示词注入](https://github.com/CodeVelo/inbox-sentry) - 免费模板，只读扫 Outlook/Hotmail 里的假指令和隐藏文字，打进审查清单；人回对错教它，MIT 文档仓，装前看清只读范围。标签：`security` `email` `template` 📦
 - [remove-your-data：把链接丢给 Bot 走官方 opt-out](https://github.com/k7cfo/remove-your-data) - 隐私清理 skill，向数据经纪商走官方退出流程，本地留记录；聊天卡片不含住址电话，Apache-2.0，装前看清要交哪些权限。标签：`privacy` `skill` `opt-out` 📦
-- [grokbot-larkbot-bridge：Lark 长连接接 Routine](https://github.com/number5meme/grokbot-larkbot-bridge) - 飞书国际版自建应用走官方长连接，纯出站把私聊和群 @ 转给 Routine webhook，可回文本图片文件；MIT，密钥和 owner 保护要先配好。标签：`lark` `bridge` `webhook` 📦
 - [grokctl：用 DevTools 从终端给桌面端派活](https://github.com/lucasjsbarbosa/grokctl) - 非官方 CLI，经 Chrome DevTools 操控 Windows 桌面端，方便 Claude Code / Codex 把活交给云端 Bot；应用一更新就可能挂。标签：`cli` `devtools` `windows` 📦
 - [agent-relay：Claude 与 Grok Bot 共享任务信箱](https://github.com/pawelmical/agent-relay) - Cloudflare Workers 上的 MCP 任务信箱，两边互相派活；要自管密钥和 webhook，MIT。标签：`mcp` `relay` `multi-agent` 📦
 - [Vehicle Fleet：官方 Fleet API 查车，指令要确认](https://github.com/matthew-rutledge-dev/grokbot-vehicle-fleet) - 社区 MCP，默认只读缓存、不主动唤醒车辆；发指令需显式打开并 confirm；自备 Tesla 开发者应用与令牌，MIT。标签：`mcp` `tesla` `fleet` 📦
@@ -276,8 +274,6 @@
 - [slack-grok-bridge：Slack 例程桥模板](https://github.com/ClawDogLabs/slack-grok-bridge) - Socket Mode 或 Worker/HTTP 中继；未声明许可证，作信号。标签：`slack` `webhook` `bridge` 📦
 - [grok-codex-native：Bot 云电脑上派 Codex](https://github.com/ystory/grok-codex-native) - 把编码任务委托给 Bot 本机云电脑上的 Codex；与 bot-codex-delegate 同类思路，装前核默认权限。标签：`codex` `delegate` `cloud-computer` 📦
 - [GrokBotBuzzBridge：Buzz 社区里问 Bot](https://github.com/headlessfounder/GrokBotBuzzBridge) - Buzz 提问转发到你的 Bot 再回帖；桥接凭证自担，别把社区当审批绕过。标签：`bridge` `community` `buzz` 📦
-- [grokbot-wechatclaw-bridge：微信 ClawBot 桥到 webhook](https://github.com/number5meme/grokbot-wechatclaw-bridge) - Tencent iLink 出站长轮询，把微信消息 JSON POST 到任意 webhook；配套 reply.sh，可给 Grok Bot Routine 回消息；无公网端口，MIT。标签：`wechat` `bridge` `webhook` `routine` 📦
-- [grokbot-qqbot-bridge：QQ Bot 桥到 webhook](https://github.com/number5meme/grokbot-qqbot-bridge) - QQ Open Platform v2 出站 WebSocket，私聊消息转发 webhook；可选 Cloudflare Worker 常开中继；和微信桥同作者，MIT。标签：`qq` `bridge` `webhook` `routine` 📦
 - [wake-grokbot：本机 Agent 叫醒在线 Bot](https://github.com/Blicae8917/wake-grokbot) - 零依赖 CLI，本地 inbox 为真相源、wake 只是 nudge；密钥走环境变量，带 doctor/限流/kill switch。MIT。标签：`bridge` `cli` `wake` `routine` 📦
 - [codex-remote：远程 MCP 操作本机 Codex 会话](https://github.com/artisbisers/codex-remote) - 非官方：列会话/开任务/读结果；本机 loopback + Cloudflare 隧道 + bearer。MIT，隧道与令牌自担。标签：`mcp` `codex` `bridge` `remote` 📦
 - [screen-ask：Mac 按住快捷键语音问屏幕](https://github.com/echris6/screen-ask) - 截图经 webhook 交给自己的 Grok Bot Routine；花钱/发送/删除先问。MIT，非官方，需图床。标签：`macos` `voice` `screenshot` `routine` 📦
