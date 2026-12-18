@@ -11,7 +11,7 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **419** 个生态项目和学习资源，每条都打开核对过
+- **420** 个生态项目和学习资源，每条都打开核对过
 - **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
@@ -115,7 +115,7 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（419）
+## 生态清单（420）
 
 ### 官方与工具（55）
 
@@ -471,12 +471,13 @@
 - [数字油画套件：把图切成可打印的分色格子和购物清单](https://github.com/Kelemek/paint-by-number-kit) - 给「数字油画」模板配的脚本，把图减色、编号、切成打印页，并按面积估颜料；色号和用量都是估算，需自己对色（MIT）。标签：`image` `template` `print` 📦
 - [内容流水线：8 个 Bot 把选题做成经核对的 WordPress 文章](https://github.com/thescottking/grok-content-pipeline) - 可导入 8 个 Bot，加上 SOP 和模板，把研究写成核对过的 WordPress 文章和社媒稿，默认一次审批再发布；目前只接 WordPress（MIT）。标签：`multi-bot` `wordpress` `content` `workflow` 📦
 
-### 自托管与替代方案（35）
+### 自托管与替代方案（36）
 
 - [XinyunOpenBot](https://github.com/dongpen-max/XinyunOpenBot) - 面向中文用户的开源替代，默认简体中文，可接多家模型。标签：`self-hosted` `chinese` 📦
 - [OpenGrokBot](https://github.com/wolfqing/OpenGrokBot) - 自托管方案，每个 Bot 一台自己的机器，模型自选。标签：`self-hosted` `byo-model` 📦
 - [open-grok-bot](https://github.com/Anil-matcha/open-grok-bot) - 本地优先的工作台，动作默认拒绝、要审批并留记录。标签：`self-hosted` `approval` 📦
 - [xiryn](https://github.com/SouravBeraAkaSpeed/xiryn) - 每个助手一台 Docker 桌面，可用 Telegram 遥控。标签：`self-hosted` `docker` 📦
+- [DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) - 基于 DeepSeek 的开源替代，多 Bot、长期记忆，中英文说明。标签：`self-hosted` `deepseek` 📦
 - [lorca](https://github.com/egoist/lorca) - 单人用的加密消息应用，助手住在里面，偏个人通讯。标签：`self-hosted` `messaging` 📦
 - [guilds](https://github.com/CigaleAI/guilds) - 团队形态的开源替代，项目较早期，适合关注。标签：`self-hosted` `early` 📦
 - [rakazo](https://github.com/elie222/rakazo) - 开源替代，模型和沙盒都自己选，用法接近 Grok Bot。标签：`self-hosted` `byo-model` 📦

@@ -862,7 +862,7 @@
   },
   {
     "url": "https://github.com/BotHarness/DeepSeekBot",
-    "kept": false,
+    "kept": true,
     "cat": "G",
     "title": "DeepSeekBot",
     "review": "基于 DeepSeek 的开源替代，多 Bot、长期记忆，中英文说明",
@@ -871,11 +871,10 @@
       "deepseek"
     ],
     "level": "只核实仓库",
-    "verified": "2026-10-21",
+    "verified": "2026-12-19",
     "repo": "BotHarness/DeepSeekBot",
-    "last_push": "2026-10-20",
-    "license": "MIT",
-    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-02 (Asia/Shanghai); link-check fails"
+    "last_push": "2026-12-18",
+    "license": "MIT"
   },
   {
     "url": "https://github.com/egoist/lorca",
