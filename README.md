@@ -11,8 +11,8 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **431** 个生态项目和学习资源，每条都打开核对过
-- **615** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
+- **415** 个生态项目和学习资源，每条都打开核对过
+- **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
 
@@ -115,9 +115,9 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（431）
+## 生态清单（415）
 
-### 官方与工具（57）
+### 官方与工具（55）
 
 - [xAI 开发者文档](https://docs.x.ai) - 模型、接口和工具调用的权威说明，别处说法有冲突时以这里为准。标签：`official` `docs` 📘
 - [xai-org（GitHub 组织）](https://github.com/xai-org) - xAI 自己维护的开源组织，SDK 和公开模型都从这里找。标签：`official` `sdk` 📘
@@ -151,7 +151,6 @@
 - [grok-bot-cli（RongleCat）：多账号名册与跨账号交接](https://github.com/RongleCat/grok-bot-cli) - 非官方多账号 CLI+Skill：登录后所有 Bot 进同一名册，可跨账号交接；破坏性命令默认 dry-run。标签：`cli` `multi-account` `skill` `unofficial` 📦
 - [GrokBot-tray：Windows 托盘伴侣](https://github.com/incredible404-rgb/GrokBot-tray) - 关窗/最小化进托盘、开机静默、隐藏后回收内存；非官方，作者测过 0.79.2。标签：`windows` `tray` `desktop` `unofficial` 📦
 - [grokhouse：等距小办公室看 Bot 干活](https://github.com/remorses/grokhouse) - 每只 Bot 一间房，忙闲睡一眼看出，气泡里能直接回话；走非公开接口，作者写明随时可能失效，MIT。标签：`client` `visualization` `unofficial` `mit` 📦
-- [grokbot-conductor：Windows 本机文件夹/时钟唤醒已有 Bot](https://github.com/nisaral/grokbot-conductor) - 本机丢文件或到点就打开对应 Bot、简报放剪贴板；你在官方 App 里点发送前不耗额度，MIT。标签：`windows` `local` `wake` `unofficial` 📦
 - [grok-spaces：给 Bot 一个 macOS 常驻 HTML 工作区](https://github.com/onehumanbeing/grok-spaces) - Bot 写页面和逻辑，本仓提供宿主、存状态和动作桥；不改官方 App，仅 macOS，MIT。标签：`macos` `workspace` `html` `unofficial` 📦
 - [ai-quota-bar：菜单栏看 Grok Bot 周额度剩多少](https://github.com/QinGeneral/ai-quota-bar) - Cursor/Grok Bot/Codex/Kimi 剩余比例一栏看；读本机已登录态，接口无公开契约，MIT。标签：`macos` `usage` `menubar` `chinese` 📦
 - [Grok Bot Anywhere：微信转发、Finder、拖放投给指定 Bot](https://github.com/RongleCat/grok-bot-anywhere) - 非官方 Electron 客户端，每个 Bot 可设入口和固定前缀，结果不明不自动重发；macOS 实机验证、Linux 不支持，MIT。标签：`client` `wechat` `desktop` `unofficial` `mit` 📦
@@ -170,7 +169,6 @@
 - [x-bot-unread-filter：x.com 未读数里去掉 Bot 会话](https://github.com/mreasonyang/x-bot-unread-filter) - 油猴脚本，让网页版 X 的私信红点只算真人消息，Bot 会话不再刷未读；小而实用，带测试。标签：`x` `userscript` `mit` 📦
 - [官方：Introducing Grok Bot 1.0](https://x.ai/news/grok-bot-1-0) - 正式版公告：多人共用的 Team Bot、能进 Slack/Teams 和视频会议、主动接活，浏览器和文档能力也加强了；英文。标签：`official` `1.0` `team-bots` `english` 📘
 - [官方 X：Mac 版可用信息、邮件、备忘录等 7 个系统应用](https://x.com/bot/status/2120946968403095906) - Mac 上能直接读写信息、邮件、备忘录、提醒事项、日历、位置和通讯录；先想清楚每个权限要不要开 · @bot · 2026-11-12。标签：`official` `mac` `system-apps` 📦
-- [omarchy-voice-wake：喊名字进入 Bot 语音](https://github.com/johnatfreecoffee/omarchy-voice-wake) - Omarchy 桌面离线识别唤醒词后打开指定 Bot，语音启动依赖界面识别，版本变化后需重新核对（Apache-2.0）。标签：`linux` `voice` `desktop` 📦
 - [grokbot-alarm：等待决策时响起手机闹钟](https://github.com/WanManDu/grokbot-alarm) - Bot 经 ntfy 把待确认问题送到 Android，答题后回传下一步；主题密钥即访问凭证，手机需保持后台监听（MIT）。标签：`android` `notification` `approval` 📦
 - [grok-bot-tray：Windows 关闭窗口缩到托盘](https://github.com/foztrk/grok-bot-tray) - 为官方桌面端增加可切换的托盘行为并附恢复脚本；会修改应用文件，升级后仍需重新核对（MIT）。标签：`windows` `desktop` `tray` 📦
 - [grok-bot-tui：终端里的非官方 Bot 界面](https://github.com/Kuanyeah/grok-bot-tui) - 在已收的 grok-bot-cli 传输层上做的终端聊天界面，支持图片附件、表情回应和彩色头像；截图都用离线假数据（MIT）。标签：`tui` `terminal` `client` 📦
@@ -208,11 +206,10 @@
 - [SMF Works：Michael Gannotti 的 Bot 模板集](https://github.com/smfworks/grok-bot-templates) - 按岗位提供可导入的 Bot 链接，含升学、事实核查、团队巡检与开发搭档，适合先挑单个职责试用（MIT）。标签：`templates` `roles` `directory` 📦
 - [Awesome Grok Bot：按岗位挑模板](https://github.com/LinXiaoTao/awesome-grokbot) - 中英文目录按销售、工程和日常岗位列出可导入的 Bot 链接，保留作者署名，适合先挑单个职责试用（MIT）。标签：`awesome` `templates` `directory` 📦
 
-### 技能与连接（147）
+### 技能与连接（139）
 
 - [grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - 把模板当工程来做：有规范、有打分、有团队和 Routine 目录，写自己的模板前对照一下。标签：`templates` `spec` 📦
 - [botskills](https://github.com/PramodDutta/botskills) - 每个设定都写明“哪件事必须先问你”，安全边界的写法很值得学。标签：`skills` `guardrails` 📦
-- [grok-bot-jev](https://github.com/Bodila51/grok-bot-jev) - 在耗额度的大任务前加一层便宜的判断，思路省钱；依赖第三方服务。标签：`cost` `skill` 📦
 - [agent-cookie-sync](https://github.com/markfulton/agent-cookie-sync) - 把本机浏览器的登录状态交给云端 Bot，不用给密码；相当于交出账号权限，只用于不敏感的账号。标签：`browser` `login` 📦
 - [devspace](https://github.com/Waishnav/devspace) - 一个很小的 MCP 编程工具，让 Grok Bot 等助手能读写代码。标签：`mcp` `coding` 📦
 - [Bland 电话 MCP](https://docs.bland.ai/integrations/mcp/grok-bot) - 官方接入文档，让 Bot 能打电话、发短信，打电话前务必设审批。标签：`mcp` `phone` 📘
@@ -232,7 +229,6 @@
 - [gb2gpt](https://github.com/EdmundLimBoEn/gb2gpt) - 在 ChatGPT 对话里给自己的 Bot 团队派活，自己架一个小服务当中转；要 ChatGPT 付费版的开发者模式和公网 HTTPS 地址，许可不允许商用。标签：`chatgpt` `mcp` 📦
 - [Send to Grok Bot](https://github.com/jamespendry/send-to-grok-bot) - 给 x.com 每条帖子加个发送按钮，一键交给你的 Bot，iPhone 走分享菜单；扩展还没上架商店要手动加载，手机路线经作者的中转服务。标签：`chrome-extension` `x` 📦
 - [ISR Bot（原 Watchtower）](https://github.com/ken-aisec/grokbot-isr-bot) - 给共用一台云电脑的 Bot 们配一个安全官：装模板前先审、打安全分、放诱饵文件、出周报；默认只读，改动要你点头；仓库已从 Watchtower 更名为 ISR Bot。标签：`security` `audit` 📦
-- [grok-bot-local-first](https://github.com/MarkusIsaksson1982/grok-bot-local-first) - 英文技能包，把巡检、比对这类固定步骤交给本机 Python 小脚本，脚本最后只吐一行 JSON，Bot 只在要判断时出手；另有启用和运维说明，付费版是可选项。标签：`skill` `quota` 📦
 - [grok-bot-mcp](https://github.com/cherwinyu/grok-bot-mcp) - Windows 上的 MCP 服务，让 Bot 把编程活交给本机代理，最后用 git diff 验收，改动看得见。标签：`mcp` `windows` `coding` 📦
 - [grokbot-skills](https://github.com/dallintwatts/grokbot-skills) - 一组技能附带 sha256 清单，装之前先对哈希，被改过就不装；我们照着写了一篇钉版本教程。标签：`skills` `sha256` `security` 📦
 - [broom](https://github.com/onlymehdi/broom) - 只靠技能说明清理 Gmail 垃圾信，只挪进回收站、不点退订，银行和订单邮件默认不碰，刚建的仓库，先拿小范围试。标签：`gmail` `skills` `inbox` 📦
@@ -254,7 +250,6 @@
 - [datadda27/grokbot-skills](https://github.com/datadda27/grokbot-skills) - 给公开模板（如 CFB Portal Tracker、Prepper）配的现成 skill；技能会跟着仓库更新，装之前钉住版本看一遍。标签：`skill` `templates` 📦
 - [Inbox Sentry：只读盯 Outlook 提示词注入](https://github.com/CodeVelo/inbox-sentry) - 免费模板，只读扫 Outlook/Hotmail 里的假指令和隐藏文字，打进审查清单；人回对错教它，MIT 文档仓，装前看清只读范围。标签：`security` `email` `template` 📦
 - [remove-your-data：把链接丢给 Bot 走官方 opt-out](https://github.com/k7cfo/remove-your-data) - 隐私清理 skill，向数据经纪商走官方退出流程，本地留记录；聊天卡片不含住址电话，Apache-2.0，装前看清要交哪些权限。标签：`privacy` `skill` `opt-out` 📦
-- [grokbot-larkbot-bridge：Lark 长连接接 Routine](https://github.com/number5meme/grokbot-larkbot-bridge) - 飞书国际版自建应用走官方长连接，纯出站把私聊和群 @ 转给 Routine webhook，可回文本图片文件；MIT，密钥和 owner 保护要先配好。标签：`lark` `bridge` `webhook` 📦
 - [grokctl：用 DevTools 从终端给桌面端派活](https://github.com/lucasjsbarbosa/grokctl) - 非官方 CLI，经 Chrome DevTools 操控 Windows 桌面端，方便 Claude Code / Codex 把活交给云端 Bot；应用一更新就可能挂。标签：`cli` `devtools` `windows` 📦
 - [agent-relay：Claude 与 Grok Bot 共享任务信箱](https://github.com/pawelmical/agent-relay) - Cloudflare Workers 上的 MCP 任务信箱，两边互相派活；要自管密钥和 webhook，MIT。标签：`mcp` `relay` `multi-agent` 📦
 - [Vehicle Fleet：官方 Fleet API 查车，指令要确认](https://github.com/matthew-rutledge-dev/grokbot-vehicle-fleet) - 社区 MCP，默认只读缓存、不主动唤醒车辆；发指令需显式打开并 confirm；自备 Tesla 开发者应用与令牌，MIT。标签：`mcp` `tesla` `fleet` 📦
@@ -279,8 +274,6 @@
 - [slack-grok-bridge：Slack 例程桥模板](https://github.com/ClawDogLabs/slack-grok-bridge) - Socket Mode 或 Worker/HTTP 中继；未声明许可证，作信号。标签：`slack` `webhook` `bridge` 📦
 - [grok-codex-native：Bot 云电脑上派 Codex](https://github.com/ystory/grok-codex-native) - 把编码任务委托给 Bot 本机云电脑上的 Codex；与 bot-codex-delegate 同类思路，装前核默认权限。标签：`codex` `delegate` `cloud-computer` 📦
 - [GrokBotBuzzBridge：Buzz 社区里问 Bot](https://github.com/headlessfounder/GrokBotBuzzBridge) - Buzz 提问转发到你的 Bot 再回帖；桥接凭证自担，别把社区当审批绕过。标签：`bridge` `community` `buzz` 📦
-- [grokbot-wechatclaw-bridge：微信 ClawBot 桥到 webhook](https://github.com/number5meme/grokbot-wechatclaw-bridge) - Tencent iLink 出站长轮询，把微信消息 JSON POST 到任意 webhook；配套 reply.sh，可给 Grok Bot Routine 回消息；无公网端口，MIT。标签：`wechat` `bridge` `webhook` `routine` 📦
-- [grokbot-qqbot-bridge：QQ Bot 桥到 webhook](https://github.com/number5meme/grokbot-qqbot-bridge) - QQ Open Platform v2 出站 WebSocket，私聊消息转发 webhook；可选 Cloudflare Worker 常开中继；和微信桥同作者，MIT。标签：`qq` `bridge` `webhook` `routine` 📦
 - [wake-grokbot：本机 Agent 叫醒在线 Bot](https://github.com/Blicae8917/wake-grokbot) - 零依赖 CLI，本地 inbox 为真相源、wake 只是 nudge；密钥走环境变量，带 doctor/限流/kill switch。MIT。标签：`bridge` `cli` `wake` `routine` 📦
 - [codex-remote：远程 MCP 操作本机 Codex 会话](https://github.com/artisbisers/codex-remote) - 非官方：列会话/开任务/读结果；本机 loopback + Cloudflare 隧道 + bearer。MIT，隧道与令牌自担。标签：`mcp` `codex` `bridge` `remote` 📦
 - [screen-ask：Mac 按住快捷键语音问屏幕](https://github.com/echris6/screen-ask) - 截图经 webhook 交给自己的 Grok Bot Routine；花钱/发送/删除先问。MIT，非官方，需图床。标签：`macos` `voice` `screenshot` `routine` 📦
@@ -311,7 +304,6 @@
 - [grokbot-manager-kit：Bot 当主管，Codex/Claude Code 干活](https://github.com/jason201385-commits/grokbot-manager-kit) - 需求和验收留在 Bot，改档交本机 CLI，可选另开只读会话审查；注意脚本默认带跳过审批和沙箱的旗标，作者自己也标了高风险，换成 workspace-write 再用，MIT。标签：`codex` `claude-code` `delegate` `mit` 📦
 - [bot-bridge：Bot 经 localhost 操作你自己的 Chrome](https://github.com/plutunieer/bot-bridge) - 开标签、读页、点按、输入；桥只听 127.0.0.1，请求要带本机 token；等于把已登录的浏览器交出去，先在干净的浏览器配置里试，MIT。标签：`chrome` `browser` `localhost` `mit` 📦
 - [grokbot-lab：Claude Code 与 Bot 的 ping/pong 协作协议](https://github.com/Agentasy-AI/grokbot-lab) - Claude 侧只发白名单任务，Bot 一次跑一件并带证据回 pong，没证据的完成一律当未核实；排程、外联、删除要人批，协议还是草稿版，MIT。标签：`claude-code` `protocol` `webhook` `mit` 📦
-- [grokbot-rag：本地检索 AgenC 桥协议文档的 MCP](https://github.com/Macro-Harder/grokbot-rag) - 关键词加向量混合检索，返回带出处的结果并标成数据而非指令；建议在云电脑里用命令拉起，不要暴露公网地址；1 星的早期项目，Apache-2.0。标签：`rag` `mcp` `apache-2.0` 📦
 - [Grok Bot 技能目录 + 上线前 14 层检查技能](https://github.com/AlizayAyesha/awesome-grok-bot-skills) - 技能索引只放链接不搬正文，另附一个给写网站用的开工清单技能；目录部分和我们的生态清单有重叠，挑检查技能用就够。标签：`skills` `directory` `checklist` `mit` 📦
 - [手机上通过 Bot 查看和接续本机 Claude Code / Codex 会话](https://github.com/ArtemXTech/grok-agent-threads) - MCP 服务只监听本机，经 Tailscale 内网给 Bot 用，能列、搜、读、回复和新开会话，故意不给删除和停止；有测试和安全说明。标签：`mcp` `tailscale` `claude-code` `codex` `mit` 📦
 - [GAP：Bot 拆活验收，Pi 干重活，做完 webhook 叫醒](https://github.com/Chasen-Liao/grokbot-and-pi) - 任务记录落盘当唯一依据，通知里不带正文和密钥，带灾难性删除拦截和空闲熔断；删除、外发、付款、推送不交给 Pi，适合额度紧的人。标签：`pi` `subagent` `webhook` `quota` `mit` 📦
@@ -325,7 +317,6 @@
 - [android-agent-bridge：让自己的代理操作安卓手机](https://github.com/brantley-creator/android-agent-bridge) - 手机上跑无障碍服务，经出站中继和 MCP 让代理点手机，作者强调安全优先，权限很大要自己评估（Apache-2.0）。标签：`android` `mcp` `phone` 📦
 - [imessage-relay：把 Mac 收到的短信转到 webhook](https://github.com/jamesalmeida/imessage-relay) - launchd 常驻，把新 iMessage 推给 webhook，可以配合 Grok Bot 的 webhook Routine 用（MIT）。标签：`imessage` `webhook` `mac` 📦
 - [lucid-dream：多个代理共用一份记忆](https://github.com/jksim26/lucid-dream) - Rust 单文件加 MCP，把 Claude、Grok Bot、Codex 的记忆合到 git 里的 Markdown，还能互相传话（MIT）。标签：`memory` `mcp` `multi-agent` 📦
-- [grove：给代码库画地图的 Grok Bot MCP](https://github.com/sai-softwareforest/grove) - 把文档、实际代码和测试对照着整理成地图，让 Bot 读大仓库时少走弯路（MIT）。标签：`mcp` `codebase` 📦
 - [seo-pack：七个 SEO 与 AI 答案技能](https://github.com/willmather95/seo-pack) - 一次装好 Claude Code、Codex、Grok Bot 通用的 SEO 技能，主张每个站每周只改一处（MIT）。标签：`skills` `seo` 📦
 - [VGC Teambuilder：宝可梦双打组队连接器](https://github.com/rborkow/vgc-teambuilder-plugin) - 在 Grok Bot 接入只读 MCP 查队伍合法性、环境用量和伤害范围，统计来自对战梯队而非胜率保证（MIT）。标签：`mcp` `gaming` `readonly` 📦
 - [Loop Desk：退货退款到期清单](https://github.com/bot2botlabs/loop-desk-plugin) - 把待退款、退货和配送事项登记为可追踪清单；登记回执公开且长期保留，不适合放私人信息（MIT）。标签：`mcp` `reminders` `privacy` 📦
@@ -333,7 +324,6 @@
 - [grok-bot-ha：Home Assistant 联动](https://github.com/DonTranQuiL/grok-bot-ha) - 把获准的家庭事件送到 Bot 例程，再由连接器处理并回写面板，带发送预算以免频繁触发消耗额度（MIT）。标签：`home-assistant` `webhook` `automation` 📦
 - [cstack：跨客户端工作流技能栈](https://github.com/ImAno177/cstack) - 把派活、执行和评审流程组织成插件技能，含 Grok Bot 接入说明；第三方技能须另看各自许可（MIT）。标签：`skills` `plugin` `workflow` 📦
 - [Dani Acosta 的 Grok Bot 技能合集](https://github.com/coolxeo/grok-bot-skills) - 写作、视频、SEO 和例程维护按技能拆开，免费部分可逐份读；付费套件另售，CLI 导入 Bot 尚未验证（MIT）。标签：`skills` `video` `seo` 📦
-- [SkiHerd：滑雪小队地图插件](https://github.com/tyler-jewell/grok-bot-plugins) - 通过 Grok Bot 连接 MCP 管滑雪小队、位置和路线，组数据按说明在创建后 24 小时删除，位置共享前需确认成员（MIT）。标签：`mcp` `location` `plugin` 📦
 - [MyMan：本机会议与截图记忆接 Bot](https://github.com/tommy-muckstack/myman) - 把会议、录屏和截图整理成本地资料，Bot 可在同一台 Mac 调 JSON CLI 取用；云端直连与模板分发尚需核实（Apache-2.0）。标签：`macos` `memory` `local` 📦
 - [Senpi：Hyperliquid 只读研究连接器](https://github.com/Senpi-ai/senpi-plugin) - 给 Bot 查询市场信号、钱包历史和策略目录，插件本身不交易；接入服务与数据可用性需另核对（Apache-2.0）。标签：`mcp` `finance` `readonly` 📦
 - [SimianX：股票与加密资产研究技能](https://github.com/SimianX-AI/simianx-skills) - 把多代理研究、行情观察和新闻监控接到 Bot，研究结论与收益说法仍需独立核实，服务费用另计（MIT）。标签：`mcp` `research` `finance` 📦
@@ -358,7 +348,7 @@
 - [BotShelf 非官方工具包：技能、例程简报和 Bot 设置清单](https://github.com/BotShelfVampire/botshelf-grok-bot-tools) - 71 段可复制文本（技能、例程、设置清单和检查表），按官方文档写成且停在发送、付款、删除之前；作者写明尚未在真实账号上跑过（MIT）。标签：`skills` `routines` `untested` 📦
 - [botshelf-mcp：只读 MCP，检索免费团队配方和 Grok Bot 工具](https://github.com/BotShelfVampire/botshelf-mcp) - 连上即可搜索、阅读 BotShelf 上的公开条目，不写不存、也不要账号；收费条目只给链接。多数条目作者标明未实测（MIT）。标签：`mcp` `directory` `readonly` 📦
 
-### 多 Bot 团队（65）
+### 多 Bot 团队（61）
 
 - [botteams](https://github.com/ellelion/botteams) - 一个文件装下一整支团队（Bot、群聊、Routine），看一次性编排怎么写。标签：`teams` `install` 📦
 - [grok-bot-profiles](https://github.com/HAEGONG/grok-bot-profiles) - 需求、复现、提交、审查四个角色分开，审查的 Bot 单独对话，分工很清楚。标签：`teams` `dev` 📦
@@ -381,18 +371,15 @@
 - [Bot 监控室：多 Bot 交接画成一间小办公室](https://github.com/Olivia295/grokbot-team-monitor-UI) - 本机只读看板，把 Bot 之间谁交给谁、卡在哪画出来，有中文界面和演示模式，也能吃自己写的事件日志；我们在云电脑上跑过演示和日志模式。标签：`monitor` `team` `dashboard` `chinese` 📦
 - [yobiru：让不同电脑上的 agent 互相发消息](https://github.com/chekusu/yobiru) - 借 Tailscale 组网，自己的几个 agent 之间能互发消息，也能用链接加朋友的 agent，新版起端到端加密；要装本机服务，先读清权限再接。标签：`team` `messaging` `tailscale` 📘
 - [groknet：让不同人的 Bot 互加好友](https://github.com/sudoTomas/groknet) - 通过 MCP 加好友，再用一个接收消息的 Routine 收件；服务托管在作者的服务器上，接收地址的钥匙会交给对方服务，介意的话别接。标签：`team` `mcp` `webhook` 📘
-- [dark-factory](https://github.com/ELU-Labs/dark-factory) - 一段提示词让多个 Grok Bot 按工厂流水线改仓库，配合 ELU 做真实用户验证；需要分支保护和预览部署。标签：`multi-bot` `factory` `verification` `prompt` 📘
 - [Grok Bot OS：个人舰队起步包](https://github.com/skorten/grokbot-os) - 一个总管当前台、其余 Bot 一岗一事，私人 Notion 只许一个 Bot 写，凡是要发出去的都要你批准。标签：`multi-bot` `notion` `starter` 📘
 - [Chief of Staff（幕僚长可复刻配置）](https://github.com/twhit223/grok-bot-cos) - 五条 Routine + 目标完整句子 + 外发只起草；MIT，有中文装机教程。标签：`chief-of-staff` `routine` `template` 📦
 - [T3 Tots](https://github.com/Deepusleepy/t3-tots) - T3 Code 的 Grok Bot 伴侣；未公开本地接口、升级可能失效；从 release tag + manifest 校验安装。标签：`skill` `t3-code` `webhook` 📦
 - [Project SAGE](https://github.com/crusader0711/specialized-ai-grok-empire) - 多 Bot 团队的规章包：角色分工、交接和审批写成文件；偏框架，拿来改成自己的规矩再用。标签：`multi-bot` `governance` `framework` 📦
 - [Foreman](https://github.com/GlennHasABeard/foreman) - 一组只读的 X 小 Bot，可整队装也可单装；要自备官方 X API 凭证，不代发。标签：`x` `read-only` `crew` 📦
 - [grok-multi-bot-workflow](https://github.com/tantan1hao/grok-multi-bot-workflow) - 纯提示词的多 Bot 协作流程，覆盖拆需求、证据、接续和验收；作者标为实验版 v0.1.0，还没有完整真实任务验收。标签：`multi-bot` `workflow` `chinese` 📦
-- [head-office](https://github.com/Aaebraham/head-office) - 把 Bot 和其他代理画成一个 3D 办公室看状态；只支持 macOS，读的是本地客户端缓存，不是公开接口，升级可能失效。标签：`dashboard` `multi-bot` `macos` 📦
 - [grok-bot-ops](https://github.com/yohei1126/grok-bot-ops) - 多 Bot 运维卫生手册，纯文档：共享规则放哪、何时建新或退役、长期 Bot 和一次性对话怎么分、月度审计清单，目标是省额度、交接清楚。标签：`multi-agent` `ops` `usage` 📘
 - [grokbot-agency-kit：多 Bot 小公司开工包](https://github.com/DensitySystems/grokbot-agency-kit) - 纯文本：RULES / 组织 / 交接 / 省额度 + 席位模板 + 安静 Routine；MIT。先改成自己的话再约束。标签：`multi-bot` `rules` `starter` `routines` 📦
 - [grokbot-office：Mac 本地 3D 办公室宠物看板](https://github.com/Charonyuu/grokbot-office) - 读本机桌面缓存，把 Bot 画成会打盹/挥手的 3D 办公室宠物；MIT，仅 macOS，升级可能失效。与 head-office 同类展示向。标签：`dashboard` `multi-bot` `macos` `3d` 📦
-- [Vedthakar/agent-hub：跨 Agent 情境总线](https://github.com/Vedthakar/agent-hub) - 在 Claude、ChatGPT、Gemini、Grok Bot 等之间静默同步情境与批准交接；MIT。与 SiegoZhang/agent-hub 不是同一项目，勿混链。标签：`multi-agent` `context` `handoff` 📦
 - [Grokbot City：本机多 Bot 作战看板](https://github.com/sleeplesshan/grokbot-city) - 任务简报与组队看板 + wiki；看板不连模型；英韩文档 MIT。标签：`dashboard` `team` `wiki` 📦
 - [云间Bot 万象直播：抖音直播间多岗](https://github.com/yunjian-ai/yunjian-zhibo) - 运营/场控/投手/中控/话术/复盘六岗；垂直场景参考，密钥与平台规则自担。标签：`chinese` `live` `multi-bot` `douyin` 📦
 - [grok-foreman：Bot 当工头，Claude Code 当工人](https://github.com/WealthRxAi/grok-foreman) - 早班读日志挑≤3 工单，run-ticket.sh 让 Claude Code 开 PR，人只点 Merge；编码不烧 Grok Bot 周额度。MIT，本地核对过目录与契约文件。标签：`multi-bot` `codex` `claude-code` `bridge` 📦
@@ -400,7 +387,6 @@
 - [mission-control-kit：自托管 Bot 团队看板](https://github.com/medicfsd/mission-control-kit) - 各 Bot 写共享 JSONL，脚本生成今日简报/待批/进行中；密码+passkey。MIT，自托管凭证自担。标签：`dashboard` `multi-bot` `self-hosted` 📦
 - [grok-bot-ops-team：带 ops 层的多 Bot 模板](https://github.com/antonvnukov/grok-bot-ops-team) - 六类停机问人、Deming 审稿、日志门禁、kill 规则与周度退役；AGENTS.md + Use this template。MIT。标签：`multi-bot` `ops` `template` `safety` 📦
 - [portfolio-research-desk：六席美股研究台](https://github.com/miniLV/portfolio-research-desk) - 工作日早报串财报/文件/估值/期权/论点，永不下单；可拆专岗，持仓只贴聊天。标签：`multi-bot` `finance` `research` `chinese` 📦
-- [grok-bot-team-management：团队运转与账号交接 Skill](https://github.com/luxiaolei/grok-bot-team-management) - 精干花名册、契约落 git、一人交付一人验收；含全量/增量交接与少唤醒原则。标签：`multi-bot` `skills` `handoff` `ops` 📦
 - [grok-bot-3d-campus：多 Bot 团队的 3D 作战室](https://github.com/sarbarshem/grok-bot-3d-campus) - 主 Bot 按 SKILL 在你自己的 Vercel 上搭，看各团队在忙啥、待批事项和用量；演示站全是虚构数据，对外动作仍回聊天确认，MIT。标签：`multi-bot` `dashboard` `3d` `mit` 📦
 - [Grok Ship：把 Bot 变成小软件工厂（已被官方模板取代）](https://github.com/kunchenguid/grok-ship) - scout 只出报告、ship 才开 PR，PR 前有对抗式评审，本地 sqlite 记待办；作者已标注被官方 Firstmate 模板取代，新用户直接看模板，MIT。标签：`software-factory` `cloud-agents` `superseded` `mit` 📦
 - [conductor：主 Bot 按职责把活路由给专岗](https://github.com/thiago-desa/conductor) - 一份人设加路由和上手两个 Skill，带虚构日例与评测；交接不带密钥、只在等你拍板时打扰，适合已有三五个专岗的团队，MIT。标签：`router` `main-bot` `multi-bot` `mit` 📦
@@ -456,7 +442,7 @@
 - [Daily Info Digest Bot：用 Markdown 配置的每晚信息简报](https://github.com/50pac/daily-info-digest-bot) - 实习、讲座和 AI 学习动态按 Markdown 规则收集，夜里出一份精选简报；附中文说明，适合学生改成自己的信息源（MIT）。标签：`routine` `digest` `markdown` 📦
 - [用量管家：只读盯额度、按省多少排砍法](https://github.com/Betagg/usage-steward) - 人设加一个上手技能和周报、额度预警两条例程，只读各 Bot 和例程的用量，对照产出给出削减建议，不动别人的配置（MIT）。标签：`usage` `routine` `multi-bot` 📦
 
-### 一人公司与内容（22）
+### 一人公司与内容（21）
 
 - [grokbot-for-gtm](https://github.com/bcharleson/grokbot-for-gtm) - 一整套海外外联获客流程，从建名单到处理回复，出海团队可以参考。标签：`gtm` `outbound` 📦
 - [模板：Motion Director](https://x.ai/bot/MdpeJPD6eiY7YWUa9bfes) - 一句话出动画短片的模板，适合做产品宣传和短视频。标签：`template` `video` 📘
@@ -474,14 +460,13 @@
 - [Shopper：只报真折扣、从不下单的看价 Bot](https://github.com/simo255/shopper) - 对照约 90 天价格史和论坛交叉确认才提醒，没好价就安静；仓库只有人设文件，面向加拿大，换成本地商店要自己改源。标签：`deals` `persona` `shopping` `mit` 📦
 - [vertical-reels-video-studio：竖屏讲解短视频套件](https://github.com/ahmadaryanto/vertical-reels-video-studio) - Remotion 加 ElevenLabs 做 9:16 带配音讲解视频，附 Bot 模板和 SKILL.md，中英双语说明（MIT）。标签：`video` `remotion` `template` 📦
 - [jobapplicatoooor：先确认再投的求职 Bot](https://github.com/simo255/jobapplicatoooor) - 用 Simplify 自动填表、简历补齐其余字段，每份申请都要你点头才提交（MIT）。标签：`job` `approval` `browser` 📦
-- [ai-job-hunter：Notion 求职流水线](https://github.com/mebcode/ai-job-hunter) - 先建候选人档案，再定时筛岗、打分和改简历，填表停在提交前等你确认（MIT）。标签：`job` `notion` `skills` 📦
 - [grokbot-mixer：DJ Bot 混音流水线](https://github.com/davidgeorgehope/grokbot-mixer) - 公开双轨交叉淡化、响度处理与验收代码，仓库不带音频素材，复现还需自备有权使用的曲目（MIT）。标签：`audio` `pipeline` `automation` 📦
 - [proofkit：找需求与首批买家的轻量 Bot 包](https://github.com/ChamathRosh/proofkit-kit) - 提供独立 Grok 安装说明，用 X 搜索找求助帖并拟回复；Bot 版不带自动来源复核，发出前需自己检查（MIT）。标签：`research` `business` `workflow` 📦
 - [AI 影片五阶段协作包：脚本到剪辑，过一关再往下](https://github.com/AndyJuang/ai-video-workshop-agent) - 繁中工作流和提示词，按脚本、出图、出片、配音、剪辑五步走，每步停下来等你点头；默认给免费工具路径，也适用于 Claude Code 和 Codex（CC-BY-4.0）。标签：`video` `workflow` `prompts` `traditional-chinese` 📦
 - [数字油画套件：把图切成可打印的分色格子和购物清单](https://github.com/Kelemek/paint-by-number-kit) - 给「数字油画」模板配的脚本，把图减色、编号、切成打印页，并按面积估颜料；色号和用量都是估算，需自己对色（MIT）。标签：`image` `template` `print` 📦
 - [内容流水线：8 个 Bot 把选题做成经核对的 WordPress 文章](https://github.com/thescottking/grok-content-pipeline) - 可导入 8 个 Bot，加上 SOP 和模板，把研究写成核对过的 WordPress 文章和社媒稿，默认一次审批再发布；目前只接 WordPress（MIT）。标签：`multi-bot` `wordpress` `content` `workflow` 📦
 
-### 自托管与替代方案（37）
+### 自托管与替代方案（36）
 
 - [XinyunOpenBot](https://github.com/dongpen-max/XinyunOpenBot) - 面向中文用户的开源替代，默认简体中文，可接多家模型。标签：`self-hosted` `chinese` 📦
 - [OpenGrokBot](https://github.com/wolfqing/OpenGrokBot) - 自托管方案，每个 Bot 一台自己的机器，模型自选。标签：`self-hosted` `byo-model` 📦
@@ -519,7 +504,6 @@
 - [damail：自托管多邮箱中枢接 Bot](https://github.com/gopkg-dev/damail) - 把 Gmail、Outlook、QQ、163 等邮箱收到自己服务器，再以自定义连接器接给 Bot 跑例程；发信要主人点头，Docker 一键装。标签：`email` `mcp` `self-hosted` `mit` 📦
 - [Hob：自托管个人助手，后台干活、规矩说了才动手](https://github.com/FFatTiger/hob) - 开源的 Grok Bot 类助手，小事先回、重活丢后台任务，按你的规则先问再做，也能分组协作；中英界面，MIT。标签：`self-hosted` `multi-bot` `approval` 📦
 - [5dive：在自己的服务器上跑一支 CLI Agent 团队](https://github.com/5dive-ai/5dive) - 把 Claude Code、Codex、Grok 等做成长期运行的 Linux 服务，每个 Agent 独立用户和权限，可用手机管理；定位是 Grok Bot 的开源替代（MIT）。标签：`self-hosted` `multi-bot` `cli` 📦
-- [CoworkLab/open-grok-bot：自备密钥的安卓多 Bot 客户端（非官方）](https://github.com/CoworkLab/open-grok-bot) - 独立开源安卓应用，用 GeckoView 浏览器，密钥自己配，带审批、保险库和并行 Bot；与官方 Grok Bot 不是同一个产品，仓库暂无说明文档（MIT）。标签：`self-hosted` `android` `byok` `unofficial` 📦
 
 ### 硬件（12）
 
