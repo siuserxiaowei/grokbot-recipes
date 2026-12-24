@@ -9021,7 +9021,7 @@
   },
   {
     "url": "https://github.com/Aaebraham/head-office",
-    "kept": true,
+    "kept": false,
     "cat": "D",
     "title": "head-office",
     "review": "把 Bot 和其他代理画成一个 3D 办公室看状态；只支持 macOS，读的是本地客户端缓存，不是公开接口，升级可能失效",
@@ -9034,7 +9034,8 @@
     "verified": "2026-10-30",
     "repo": "Aaebraham/head-office",
     "last_push": "2026-10-30",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-25 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/njm-cursor-x/webex-grok",

@@ -11,7 +11,7 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **416** 个生态项目和学习资源，每条都打开核对过
+- **415** 个生态项目和学习资源，每条都打开核对过
 - **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
@@ -115,7 +115,7 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（416）
+## 生态清单（415）
 
 ### 官方与工具（55）
 
@@ -348,7 +348,7 @@
 - [BotShelf 非官方工具包：技能、例程简报和 Bot 设置清单](https://github.com/BotShelfVampire/botshelf-grok-bot-tools) - 71 段可复制文本（技能、例程、设置清单和检查表），按官方文档写成且停在发送、付款、删除之前；作者写明尚未在真实账号上跑过（MIT）。标签：`skills` `routines` `untested` 📦
 - [botshelf-mcp：只读 MCP，检索免费团队配方和 Grok Bot 工具](https://github.com/BotShelfVampire/botshelf-mcp) - 连上即可搜索、阅读 BotShelf 上的公开条目，不写不存、也不要账号；收费条目只给链接。多数条目作者标明未实测（MIT）。标签：`mcp` `directory` `readonly` 📦
 
-### 多 Bot 团队（62）
+### 多 Bot 团队（61）
 
 - [botteams](https://github.com/ellelion/botteams) - 一个文件装下一整支团队（Bot、群聊、Routine），看一次性编排怎么写。标签：`teams` `install` 📦
 - [grok-bot-profiles](https://github.com/HAEGONG/grok-bot-profiles) - 需求、复现、提交、审查四个角色分开，审查的 Bot 单独对话，分工很清楚。标签：`teams` `dev` 📦
@@ -377,7 +377,6 @@
 - [Project SAGE](https://github.com/crusader0711/specialized-ai-grok-empire) - 多 Bot 团队的规章包：角色分工、交接和审批写成文件；偏框架，拿来改成自己的规矩再用。标签：`multi-bot` `governance` `framework` 📦
 - [Foreman](https://github.com/GlennHasABeard/foreman) - 一组只读的 X 小 Bot，可整队装也可单装；要自备官方 X API 凭证，不代发。标签：`x` `read-only` `crew` 📦
 - [grok-multi-bot-workflow](https://github.com/tantan1hao/grok-multi-bot-workflow) - 纯提示词的多 Bot 协作流程，覆盖拆需求、证据、接续和验收；作者标为实验版 v0.1.0，还没有完整真实任务验收。标签：`multi-bot` `workflow` `chinese` 📦
-- [head-office](https://github.com/Aaebraham/head-office) - 把 Bot 和其他代理画成一个 3D 办公室看状态；只支持 macOS，读的是本地客户端缓存，不是公开接口，升级可能失效。标签：`dashboard` `multi-bot` `macos` 📦
 - [grok-bot-ops](https://github.com/yohei1126/grok-bot-ops) - 多 Bot 运维卫生手册，纯文档：共享规则放哪、何时建新或退役、长期 Bot 和一次性对话怎么分、月度审计清单，目标是省额度、交接清楚。标签：`multi-agent` `ops` `usage` 📘
 - [grokbot-agency-kit：多 Bot 小公司开工包](https://github.com/DensitySystems/grokbot-agency-kit) - 纯文本：RULES / 组织 / 交接 / 省额度 + 席位模板 + 安静 Routine；MIT。先改成自己的话再约束。标签：`multi-bot` `rules` `starter` `routines` 📦
 - [grokbot-office：Mac 本地 3D 办公室宠物看板](https://github.com/Charonyuu/grokbot-office) - 读本机桌面缓存，把 Bot 画成会打盹/挥手的 3D 办公室宠物；MIT，仅 macOS，升级可能失效。与 head-office 同类展示向。标签：`dashboard` `multi-bot` `macos` `3d` 📦
