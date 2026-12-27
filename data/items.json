@@ -10037,7 +10037,7 @@
   },
   {
     "url": "https://github.com/StefMVP/omarchy-grokbot-voice",
-    "kept": true,
+    "kept": false,
     "cat": "A",
     "title": "Grok Bot Voice（Omarchy）",
     "review": "Omarchy 热键开始、静音、挂断语音通话，不抢键盘焦点；安装会开本地调试口，agent id 要自己从 DevTools 抄，非官方",
@@ -10050,7 +10050,8 @@
     "verified": "2026-11-01",
     "source": "upstream-1101",
     "repo": "StefMVP/omarchy-grokbot-voice",
-    "license": "MIT"
+    "license": "MIT",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-27 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/yohei1126/grok-bot-ops",

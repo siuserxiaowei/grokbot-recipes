@@ -11,7 +11,7 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **415** 个生态项目和学习资源，每条都打开核对过
+- **414** 个生态项目和学习资源，每条都打开核对过
 - **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
@@ -115,9 +115,9 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（415）
+## 生态清单（414）
 
-### 官方与工具（55）
+### 官方与工具（54）
 
 - [xAI 开发者文档](https://docs.x.ai) - 模型、接口和工具调用的权威说明，别处说法有冲突时以这里为准。标签：`official` `docs` 📘
 - [xai-org（GitHub 组织）](https://github.com/xai-org) - xAI 自己维护的开源组织，SDK 和公开模型都从这里找。标签：`official` `sdk` 📘
@@ -143,7 +143,6 @@
 - [Grok Box：restic 加密备份云电脑到自己的 Drive](https://github.com/dorukardahan/grokbox) - Time Machine 式增量加密备份 /workspace 与 /home/box；默认会把密钥也打进加密仓，密码要另存两处，MIT。标签：`backup` `restic` `encrypted` 📦
 - [GrokDeck](https://github.com/Gamedesigner/grokdeck) - 第三方 Mac / Windows 客户端，给 Bot 多的人用：置顶、分组、搜缓存对话，还能看云电脑；走非官方接口、预览版，凭证只留内存。标签：`desktop` `client` `ios` 📘
 - [Homebot](https://github.com/lumpinif/Homebot) - Mac 应用：用 iPhone 或 HomePod 的 Siri 问自己的 Bot，回答由 Siri 念出；要常开 Mac，局域网明文，早期版本未走 Apple 公证。标签：`siri` `homepod` `voice` 📘
-- [Grok Bot Voice（Omarchy）](https://github.com/StefMVP/omarchy-grokbot-voice) - Omarchy 热键开始、静音、挂断语音通话，不抢键盘焦点；安装会开本地调试口，agent id 要自己从 DevTools 抄，非官方。标签：`linux` `voice` `hotkey` 📘
 - [1Password Support：Connect 1Password to Grok Bot](https://support.1password.com/1password-grok-bot/) - 官方步骤与边界：个人/家庭账户、8.12.42+、桌面 0.75+/移动 1.16+、Personal/Private、30 天批准；不填 Passkey/SSO/卡。标签：`official` `1password` `docs` 📘
 - [Bookmark Persona：发帖 vs 收藏趣味卡](https://github.com/ItsOdeLeo/bookmark-persona) - 对比发出的你与收藏的你，出类型与分享卡；纯娱乐，数据留在 Bot。标签：`template` `x` `fun` 📦
 - [gb-launcher：一台 Mac 并排多个 Grok Bot 账号](https://github.com/paulpierre/gb-launcher) - 小 CLI 启动器并排多账号；仅本机隔离会话，不是安全沙箱，密钥仍各自保管。标签：`desktop` `multi-account` `mac` 📦
