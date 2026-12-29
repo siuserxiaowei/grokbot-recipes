@@ -13882,7 +13882,7 @@
   },
   {
     "url": "https://github.com/AlizayAyesha/awesome-grok-bot-skills",
-    "kept": true,
+    "kept": false,
     "cat": "C",
     "title": "Grok Bot 技能目录 + 上线前 14 层检查技能",
     "review": "技能索引只放链接不搬正文，另附一个给写网站用的开工清单技能；目录部分和我们的生态清单有重叠，挑检查技能用就够",
@@ -13896,7 +13896,8 @@
     "verified": "2026-11-11",
     "repo": "AlizayAyesha/awesome-grok-bot-skills",
     "license": "MIT",
-    "last_push": "2026-11-11"
+    "last_push": "2026-11-11",
+    "drop_reason": "upstream GitHub repo returns 404 as of 2026-12-30 (Asia/Shanghai); link-check fails"
   },
   {
     "url": "https://github.com/moeghashim/seo-growth-playbook",
@@ -14749,7 +14750,7 @@
     "date": "2026-11-12"
   },
   {
-    "url": "https://skyao.net/learning-personal-agent/docs/grok-bot/sources/official/2026-11-05-docs-work/",
+    "url": "https://github.com/skyao/learning-personal-agent/blob/main/content/zh-cn/docs/grok-bot/sources/official/2026-11-05-docs-work/index.md",
     "kept": true,
     "cat": "I",
     "title": "Personal Agent 学习笔记：官方 Work 文档中文整理（skyao）",
@@ -14760,7 +14761,7 @@
       "notes"
     ],
     "level": "读过内容",
-    "verified": "2026-11-13",
+    "verified": "2026-12-30",
     "source": "search"
   },
   {

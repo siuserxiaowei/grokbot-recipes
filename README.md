@@ -11,7 +11,7 @@
 ## 一眼看完
 
 - **84** 个配方，格式统一，提示词可以直接复制
-- **414** 个生态项目和学习资源，每条都打开核对过
+- **413** 个生态项目和学习资源，每条都打开核对过
 - **611** 篇社区教程，见 [社区教程精选](docs/community-tutorials.md)
 - **90** 个官方模板市场模板的中文教程，见 [模板市场教程](docs/marketplace-templates.md)
 - **116** 篇 grokguide.si 自己的教程
@@ -115,7 +115,7 @@
 | [X 雷达：每天一轮，只推有用的](recipes/x-radar.md) | 做内容、做海外市场的人 |
 | [X 传播分工作台：只读扫帖，你自己点发布](recipes/x-virality-score.md) | 在 X 上发内容、想盯一批账号的爆款与趋势词、又不想让 Bot 代发的人 |
 
-## 生态清单（414）
+## 生态清单（413）
 
 ### 官方与工具（54）
 
@@ -205,7 +205,7 @@
 - [SMF Works：Michael Gannotti 的 Bot 模板集](https://github.com/smfworks/grok-bot-templates) - 按岗位提供可导入的 Bot 链接，含升学、事实核查、团队巡检与开发搭档，适合先挑单个职责试用（MIT）。标签：`templates` `roles` `directory` 📦
 - [Awesome Grok Bot：按岗位挑模板](https://github.com/LinXiaoTao/awesome-grokbot) - 中英文目录按销售、工程和日常岗位列出可导入的 Bot 链接，保留作者署名，适合先挑单个职责试用（MIT）。标签：`awesome` `templates` `directory` 📦
 
-### 技能与连接（139）
+### 技能与连接（138）
 
 - [grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) - 把模板当工程来做：有规范、有打分、有团队和 Routine 目录，写自己的模板前对照一下。标签：`templates` `spec` 📦
 - [botskills](https://github.com/PramodDutta/botskills) - 每个设定都写明“哪件事必须先问你”，安全边界的写法很值得学。标签：`skills` `guardrails` 📦
@@ -303,7 +303,6 @@
 - [grokbot-manager-kit：Bot 当主管，Codex/Claude Code 干活](https://github.com/jason201385-commits/grokbot-manager-kit) - 需求和验收留在 Bot，改档交本机 CLI，可选另开只读会话审查；注意脚本默认带跳过审批和沙箱的旗标，作者自己也标了高风险，换成 workspace-write 再用，MIT。标签：`codex` `claude-code` `delegate` `mit` 📦
 - [bot-bridge：Bot 经 localhost 操作你自己的 Chrome](https://github.com/plutunieer/bot-bridge) - 开标签、读页、点按、输入；桥只听 127.0.0.1，请求要带本机 token；等于把已登录的浏览器交出去，先在干净的浏览器配置里试，MIT。标签：`chrome` `browser` `localhost` `mit` 📦
 - [grokbot-lab：Claude Code 与 Bot 的 ping/pong 协作协议](https://github.com/Agentasy-AI/grokbot-lab) - Claude 侧只发白名单任务，Bot 一次跑一件并带证据回 pong，没证据的完成一律当未核实；排程、外联、删除要人批，协议还是草稿版，MIT。标签：`claude-code` `protocol` `webhook` `mit` 📦
-- [Grok Bot 技能目录 + 上线前 14 层检查技能](https://github.com/AlizayAyesha/awesome-grok-bot-skills) - 技能索引只放链接不搬正文，另附一个给写网站用的开工清单技能；目录部分和我们的生态清单有重叠，挑检查技能用就够。标签：`skills` `directory` `checklist` `mit` 📦
 - [手机上通过 Bot 查看和接续本机 Claude Code / Codex 会话](https://github.com/ArtemXTech/grok-agent-threads) - MCP 服务只监听本机，经 Tailscale 内网给 Bot 用，能列、搜、读、回复和新开会话，故意不给删除和停止；有测试和安全说明。标签：`mcp` `tailscale` `claude-code` `codex` `mit` 📦
 - [GAP：Bot 拆活验收，Pi 干重活，做完 webhook 叫醒](https://github.com/Chasen-Liao/grokbot-and-pi) - 任务记录落盘当唯一依据，通知里不带正文和密钥，带灾难性删除拦截和空闲熔断；删除、外发、付款、推送不交给 Pi，适合额度紧的人。标签：`pi` `subagent` `webhook` `quota` `mit` 📦
 - [Tiko：给 Codex 配一个按项目绑定的 Grok Bot 专家](https://github.com/kaitoflow/tiko) - 让 Bot 给 Codex 做分析、质询和独立评审，跨会话复用同一个项目专家；作者提醒发送回执不等于做完、可能会新建或改名 Bot，先在测试项目里试。标签：`codex` `review` `mcp` `mit` 📦
@@ -553,7 +552,7 @@
 - [Awesome Grok Bots（ctrlcmdshft）](https://github.com/ctrlcmdshft/awesome-grok-bots) - 279 个第三方 Bot 清单，隐私清理优先；yaml 生成分类；CC0。标签：`directory` `privacy` `templates` 📦
 - [GrokBot Guide（一宿君）](https://github.com/anightmonarch/grokbot-guide) - 中文手册站 grokbotguide.pages.dev；与 JeffShanCha/grokbotguide 不同项目。标签：`chinese` `guide` `templates` 📦
 - [Study GrokBot：每日一题中英专栏](https://studygrokbot.com/zh/) - 非官方学习站，每天一期可复制提示词和练习，中英对照；源码在 Licoy/study-grokbot，MIT。本轮核过 11-11 @bot 与 X Chat 一期，说法对得上官方文档。标签：`chinese` `guide` `daily` `mit` 📦
-- [Personal Agent 学习笔记：官方 Work 文档中文整理（skyao）](https://skyao.net/learning-personal-agent/docs/grok-bot/sources/official/2026-11-05-docs-work/) - 把官方 Work with Grok Bot 文档逐段译成中文并加摘要，查 Bot、群聊、技能和 Routine 的原始说法时方便。标签：`docs` `chinese` `notes` 📦
+- [Personal Agent 学习笔记：官方 Work 文档中文整理（skyao）](https://github.com/skyao/learning-personal-agent/blob/main/content/zh-cn/docs/grok-bot/sources/official/2026-11-05-docs-work/index.md) - 把官方 Work with Grok Bot 文档逐段译成中文并加摘要，查 Bot、群聊、技能和 Routine 的原始说法时方便。标签：`docs` `chinese` `notes` 📦
 - [awesome-grokbots：三语 Bot 与连接器目录](https://github.com/Spidermanrobin/awesome-grokbots) - 按场景列出 Bot、技能和指南并保留来源，作者明确区分链接可访问与实际跑通，适合交叉找案例（MIT）。标签：`awesome` `directory` `multilingual` 📦
 - [agent 安全规则包：删、花、发、强推先问](https://github.com/iiGeek/agent-safety-rules) - 一份可直接粘进 AGENTS.md、CLAUDE.md 或 Bot 说明的安全规则，不限于 Grok Bot，适合给多 Bot 和编码 agent 统一底线（MIT）。标签：`safety` `rules` `agents-md` 📦
 
